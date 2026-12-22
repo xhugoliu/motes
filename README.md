@@ -2,7 +2,7 @@
 
 # Motes - 思维导图大纲笔记
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 <p align="center">
   <a href="./motes-frontend/README.md">
@@ -291,7 +291,7 @@ npm run dev
 
 # Motes - Mind Map Outline Notes
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 <p align="center">
   <a href="./motes-frontend/README_en.md">
