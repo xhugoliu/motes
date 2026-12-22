@@ -153,7 +153,7 @@ Motes 致力于将碎片化的知识微粒通过 AI 技术连接起来，通过�
 
 ### 1. 克隆项目
 ```bash
-git clone https://github.com/LiuXuo/Motes
+git clone https://github.com/xhugoliu/motes
 cd motes
 ```
 
@@ -294,13 +294,13 @@ npm run dev
 <p align="center"><a href="#zh">简体中文</a></p>
 
 <p align="center">
-  <a href="./motes-frontend/README_en.md">
+  <a href="./motes-frontend/README.md">
     <img src="https://img.shields.io/badge/Frontend-README-blue?style=for-the-badge&logo=markdown" alt="Frontend README">
   </a>
-  <a href="./motes-backend/README_en.md">
+  <a href="./motes-backend/README.md">
     <img src="https://img.shields.io/badge/Backend-README-blue?style=for-the-badge&logo=markdown" alt="Backend README">
   </a>
-  <a href="./API_DOCUMENTATION_en.md">
+  <a href="./API_DOCUMENTATION.md">
     <img src="https://img.shields.io/badge/API-DOCUMENTATION-blue?style=for-the-badge&logo=markdown" alt="API DOCUMENTATION">
   </a>
 </p>
@@ -442,7 +442,7 @@ Motes is committed to connecting fragmented knowledge particles through AI techn
 
 ### 1. Clone the Project
 ```bash
-git clone https://github.com/LiuXuo/Motes
+git clone https://github.com/xhugoliu/motes
 cd motes
 ```
 
